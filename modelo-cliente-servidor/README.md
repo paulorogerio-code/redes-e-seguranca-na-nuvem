@@ -1,13 +1,5 @@
-# Modelo Cliente Servidor
+# Cliente e servidor
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Cliente pede, servidor responde. Parece simples, mas muita confusão nasce de não saber onde cada parte do sistema está rodando.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Desenhe o caminho de um login: navegador, rede, servidor, banco de dados e volta. Marque onde a senha trafega e onde ela é conferida.
