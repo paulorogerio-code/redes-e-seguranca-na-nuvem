@@ -1,0 +1,3 @@
+18:20 IP 192.168.0.42 DNS banco-escola.local
+18:21 IP 192.168.0.17 DNS videos.local
+Suspeito: IP repetido acesso restrito.
