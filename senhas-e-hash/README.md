@@ -1,13 +1,5 @@
-# Senhas E Hash
+# Senhas e hash
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Senha não se guarda em texto puro. O sistema guarda um hash, calculado de um jeito que permite conferir a senha digitada sem revelar a original.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Hash não é criptografia reversível. Também não adianta usar hash fraco ou igual para todo mundo: sal e algoritmo adequado fazem parte da conversa.
