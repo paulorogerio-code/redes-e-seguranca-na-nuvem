@@ -1,13 +1,5 @@
-# Dns Http
+# DNS e HTTP
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Quando você digita um endereço, primeiro o navegador precisa descobrir para onde ir. Isso é trabalho do DNS. Depois ele conversa com o servidor usando HTTP ou HTTPS.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Acompanhe essa sequência com um site conhecido e identifique onde pode falhar: nome errado, servidor fora do ar, certificado vencido ou conexão lenta.
